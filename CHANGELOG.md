@@ -2,7 +2,7 @@
 
 # v1.19.0 / 2026-12-07
 
-* Build with go1.27.3
+* Build with go1.27.4
 * Bump actions version
 * Bump dependencies
 
