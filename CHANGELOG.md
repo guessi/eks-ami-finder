@@ -1,5 +1,11 @@
 <!-- markdownlint-disable -->
 
+# v1.19.0 / 2026-12-07
+
+* Build with go1.27.3
+* Bump actions version
+* Bump dependencies
+
 # v1.18.0 / 2026-10-22
 
 * Build with go1.27.3
